@@ -24,13 +24,22 @@ public class Main {
 //            System.out.println("Os números são iguais.");
 //        }
 
-        String a = "python";
-        String b = "python";
+//
+        // ---------------------------------------------------------
+//
+        int sal = 1900;
+        double n1 = sal * 0.95;
+        double n2 = sal * 0.9;
+        double n3 = sal * 0.8;
 
-        if (a.equalsIgnoreCase(b)) {
-            System.out.println("As palavras são iguais.");
+        if (sal <= 900) {
+            System.out.println("Você é isento");
+        } else if (sal > 900 && sal <= 1500) {
+            System.out.println("Seu salário sofrerá um desconto de 5% e será igual a " + n1);
+        } else if (sal > 1500 && sal <= 2500) {
+            System.out.println("Seu salário sofrerá um desconto de 10% e será igual a " + n2);
         } else {
-            System.out.println("As palavras são diferentes.");
+            System.out.println("Seu salário sofrerá um desconto de 20% e será igual a " + n3);
         }
     }
 }
